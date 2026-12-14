@@ -28,6 +28,12 @@ pkgman install fliqlo
 arm64 ではパッケージが `libscreensaver.so` と **ScreenSaver** 環境設定も
 インストールします。RENKU arm64 イメージは最小ビルドで、どちらも含まれていません。
 
+または 1 行のコマンドでも入れられます。アーキテクチャに合うリポジトリを自動で選びます ([説明](https://github.com/rainygirl/renkuos-rappmarket/blob/main/README.ja.md)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- fliqlo
+```
+
 ## 使い方
 
 1. **Deskbar -> Preferences -> ScreenSaver** を開きます。

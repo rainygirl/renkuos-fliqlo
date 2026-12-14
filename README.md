@@ -27,6 +27,12 @@ that image has no TLS; use `http://` instead of `https://`.
 On arm64 the package also brings `libscreensaver.so` and the **ScreenSaver**
 preferences: RENKU arm64 images are minimum builds and leave both out.
 
+Or with one command, which picks the repository for the architecture by itself ([how it works](https://github.com/rainygirl/renkuos-rappmarket#install-with-one-command)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- fliqlo
+```
+
 ## Use
 
 1. Open **Deskbar -> Preferences -> ScreenSaver**.
